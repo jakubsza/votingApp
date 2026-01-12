@@ -9,7 +9,7 @@ import java.util.List;
 public interface ElectionService {
 
     ElectionResponse addNewElection(CreateElectionRequest createElectionRequest) throws Exception;
-    ElectionResponse updateElection(long id, UpdateElectionRequest createElectionRequest);       //TODO: nie wiem czy to będzie ok, muszę się zastanowić, musi być jako patch
+    ElectionResponse updateElection(long id, UpdateElectionRequest createElectionRequest);
     void deleteElection(long id);
     List<ElectionResponse> getAllElections();
 }

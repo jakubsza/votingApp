@@ -33,7 +33,6 @@ public class SecurityConfig {
                                 "/swagger-resources/**", "/webjars/**").permitAll()
                         .requestMatchers("/api/election/**").hasRole("ADMIN")
                         .requestMatchers("/api/user/create").permitAll()
-//                        .requestMatchers("/api/user/create").hasAnyRole("ADMIN", "VOTER")
                         .requestMatchers("/api/user/block/**").hasRole("ADMIN")
                         .requestMatchers("/api/user/unblock/**").hasRole("ADMIN")
                                 .requestMatchers("/api/voting/vote").hasAnyRole("ADMIN", "VOTER")
